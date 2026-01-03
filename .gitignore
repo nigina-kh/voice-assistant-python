@@ -1,0 +1,14 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+__pycache__/
+*.py[cod]
+venv/
+env/
+ENV/
+*.env
+
+.idea/
+
+.DS_Store
